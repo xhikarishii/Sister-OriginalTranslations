@@ -364,6 +364,23 @@
             "Reduces Bleed damage taken by \\c[10]30%\\c[0]"
         ]
     },
+    "28": {
+        "name": [
+            "Oni Hand"
+        ],
+        "subtitle": [
+            ""
+        ],
+        "description": [
+            "A massive arm brimming with the brute strength of the Oni clan",
+			"It symbolizes a power so fierce it can easily crush solid rock",
+			"For humans, it is a force far too difficult to control"
+        ],
+        "ability": [
+            "Physical attack power +100%. Attack speed decreases",
+            "Weapons are more likely to break during attacks"
+        ]
+    },
     "29": {
         "name": [
             "Saucy Jacky"
@@ -616,7 +633,9 @@
         "name": [
             "Fist of Fury"
         ],
-        "subtitle": "",
+        "subtitle": [
+		    "\"Left hand hits hard, right hand hits harder.\""
+		],
         "description": [
             "A powerful magical fist",
             "Seething with unknown rage, it remains tightly clenched…"
@@ -656,6 +675,23 @@
 			"Each linked servant grants you a healing effect"
         ]
     },
+    "49": {
+        "name": [
+            "Red Horn"
+        ],
+        "subtitle": [
+            "\"Don't you ever stop！\""
+        ],
+        "description": [
+            "A crimson horn filled with the Jackalope’s magic",
+			"If magic could be supplied endlessly, it might keep accelerating ",
+			"until it became a comet streaking across the sky!"
+        ],
+        "ability": [
+            "When fully charged, Senpo has no cooldown and moves faster",
+			"Once the charge is depleted, it will auto-recharge"
+        ]
+    },
     "50": {
         "name": [
             "Potato Chips"
@@ -667,6 +703,21 @@
         ],
         "ability": [
             "Attracts seagulls that steal your chips"
+        ]
+    },
+    "52": {
+        "name": [
+            "Shadowcrawler Gift"
+        ],
+        "subtitle": "",
+        "description": [
+            "Said to be a symbol from the depths where shadows creep",
+            "holding it makes you feel as if something is ",
+			"quietly writhing behind you—"
+        ],
+        "ability": [
+            "Movement speed increases",
+			"Gain the attention of ▓▓▓▓▓▓▓"
         ]
     },
     "53": {
@@ -742,8 +793,7 @@
 		   "burned by fate’s emotions, you too inherit this forbidden technique! "
         ],
         "ability": [
-           "Unleash a special move with the right command ",
-		   "The lower your HP, the stronger the special move"
+           "Unlock and allow the use of Skill \\c[27]Musou Burst Stream"
         ]
     },
     "59": {
@@ -920,6 +970,37 @@
             "Strengthens the damage and form of fire-element magic"
         ]
     },
+    "75": {
+        "name": [
+            "Demon Eyeball"
+        ],
+        "subtitle": "",
+        "description": [
+            "An eyeball taken from a demon. It’s still watching.  ",
+            "Demons skilled at manipulating minds often possess the ability ",
+			"to see through things. Perhaps it allows you to notice details ",
+			"that would otherwise be overlooked..."
+        ],
+        "ability": [
+            "Reveals hidden objects and paths while equipped"
+        ]
+    },
+    "77": {
+        "name": [
+            "A Maiden's Prayer"
+        ],
+        "subtitle": [
+            "\"Fish… so many fish… piles of salmon…\""
+        ],
+        "description": [
+            "A prayer offered by an archdemon obsessed with eating salmon",
+            "Saying it can warp reality might be a bit of an exaggeration…",
+			"but she is genuinely, earnestly waiting for offerings to arrive"
+        ],
+        "ability": [
+            "More likely to obtain \\ii[142] and \\ii[143]"
+        ]
+    },	
     "80": {
         "name": [
             "Royal Decree"
@@ -1013,12 +1094,12 @@
             "\"\\str[121], you kept your promise well!\""		
 		],
         "description": [
-            "The little sister who always admired and worried about",
-            "her \\str[121] finally shows a satisfied smile",
-            "For \\str[121], it's enough to be the motivation to keep going"
+            "The perfect smile finally shown by \\str[120] ",
+            "who has always admired and worried about \\str[121]—",
+            "a smile that becomes his motivation to keep moving forward"
         ],
         "ability": [
-            "Desire up, all stats up"
+            "Desire up, all stats increased"
         ]
     },
     "130": {
@@ -1030,10 +1111,11 @@
 		],
         "description": [
             "Panties received from \\str[120] due to a misunderstanding",
-            "Never returned, but deep down, there's happiness"
+            "Although no suitable chance to return it has ever come up,",
+			"deep down inside, a faint sense of joy quietly lingers..."
         ],
         "ability": [
-            "Inspired by \\str[120]. When HP < 50%, gain auto-recovery"
+            "Automatically regenerates HP when below 50%"
         ]
     },
     "131": {

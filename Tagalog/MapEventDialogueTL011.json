@@ -143,7 +143,21 @@
         ],
         "4": [
             "Also, it was so spicy that \\str[120] started crying instantly…"
-        ]		
+        ],
+        "5": [
+            "\\{The savory, fragrant meat dish is a success!",
+            "\\str[120] looks like she can't wait to dig in—!"
+        ],
+        "6": [
+            "Before I could even react,",
+            "\\str[120] had already polished off all the meat ",
+            "on the plate with incredible gusto..."
+        ],
+        "7": [
+            "\\{\\ii[\\v[78]] is a success!    \\w[30]",
+            "\\str[120] looks like she's really looking forward ",
+            "to the taste!"
+        ]			
     },
   "17": {
         "0": [
@@ -232,6 +246,12 @@
 		"6": [
             "\\nl< >\"Leave it to me! ",
 			"I’m confident I can make something really tasty!\""
+        ],
+		"7": [
+            "Leave it to me!"
+        ],	
+		"8": [
+            "I’ll handle dinner tonight!"
         ]			
     },
   "22": {

@@ -136,7 +136,7 @@
   "28": {
     "name": [],
     "subtitle": [
-	  "Gaming "
+	  "Gaming \\str[120]"
 	],
     "description": [
       ""	
@@ -159,7 +159,7 @@
   "29": {
     "name": [],
     "subtitle": [
-	  "Bathing "
+	  "Bathing \\str[120]"
 	],
     "description": [
       ""	
@@ -182,7 +182,7 @@
   "30": {
     "name": [],
     "subtitle": [
-	  "Resting "
+	  "Resting \\str[120]"
 	],
     "description": [
       ""
@@ -229,7 +229,7 @@
   "31": {
     "name": [],
     "subtitle": [
-	  "Sleeping "
+	  "Sleeping \\str[120]"
 	],
     "description": [
       ""
@@ -270,13 +270,19 @@
              "\\str[120] is almost awake",
 			 "but her senses are still hazy"
            ]
+		},
+		"6": {
+           "description": [
+		     "Defenseless in sleep, lost in ",
+             "last night's blissful exhaustion"
+           ]
 		}
 	}
   },   
   "32": {
     "name": [],
     "subtitle": [
-	  "Hungry "
+	  "Hungry \\str[120]"
 	],
     "description": [
       ""	
@@ -305,7 +311,7 @@
   "33": {
     "name": [],
     "subtitle": [
-	  "Relaxing "
+	  "Relaxing \\str[120]"
 	],
     "description": [
       ""	
@@ -322,7 +328,7 @@
   "34": {
     "name": [],
     "subtitle": [
-	  "Brushing "
+	  "Brushing \\str[120]"
 	],
     "description": [
       ""	
@@ -354,7 +360,7 @@
   "40": {
     "name": [],
     "subtitle": [
-      "Crying "	
+      "Crying \\str[120]"	
 	],	
     "description": [
       ""
@@ -389,9 +395,38 @@
              "\\str[120] curls up like a kitten, ",
 			 "sneaking glances at me."
            ]
+		},
+		"1": {
+           "description": [
+             "She pressed close to mine, ",
+			 "like holding a warm pillow."
+           ]
 		}
 	}	
-  }, 
+  },   
+  "43": {
+    "name": [],
+    "subtitle": [
+	  "Frightened \\str[120]"
+	],
+    "description": [
+      ""	
+    ],
+	"variants": {
+		"0": {
+           "description": [
+             "\\str[120] clung tightly to me,",
+			 "her body trembling slightly…"
+           ]
+		},
+		"1": {
+           "description": [
+             "Our bodies were completely entwined, ",
+			 "exchanging warmth with each other…"
+           ]
+		}	
+	}	
+  },  
   "45": {
     "name": [],
     "subtitle": [
@@ -410,6 +445,15 @@
       "Cook a meat dish"
     ]
   },
+  "54": {
+    "name": [],
+    "subtitle": [
+      "\"rustle... rustle...\""
+    ],
+    "description": [
+      "You are being closely watched by a group of small creatures..."
+    ]
+  },
   "55": {
     "name": [],
     "subtitle": [
@@ -425,7 +469,7 @@
       "\"I feel like I can do anything right now\""
     ],
     "description": [
-      "Sage Mode activated, all stats increased"
+      "Kenja Mode activated, all stats increased"
     ]
   },
   "58": {
